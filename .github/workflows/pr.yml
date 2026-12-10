@@ -4,6 +4,9 @@ on:
   pull_request:
     branches:
       - main
+    # The Nightly workflow runs test-generated before it opens these PRs.
+    paths-ignore:
+      - 'generated/**'
   push:
     branches:
       - main

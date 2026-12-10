@@ -4,6 +4,9 @@ on:
   pull_request:
     branches:
       - main
+    # The nightly and manual jobs run test-generated before they open these PRs.
+    paths-ignore:
+      - 'generated/**'
   push:
     branches:
       - main

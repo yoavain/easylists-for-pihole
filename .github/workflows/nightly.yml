@@ -4,6 +4,7 @@ on:
   schedule:
     # Off the top of the hour, where GitHub delays scheduled runs the most.
     - cron:  '37 3 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write

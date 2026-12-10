@@ -55,5 +55,4 @@ Edit `resources/input.ts`: add a new key (becomes the output filename) with an a
 ## CI Workflows
 
 - **`pr.yml` (Code CI)**: runs `npm run build` on PRs and pushes to `main`. PRs that change only `generated/` are skipped.
-- **`nightly.yml`**: daily at 03:37 UTC — runs `npm run parse && npm run test-generated`, commits results to a `generated` branch, and auto-merges a PR into `main` if anything changed.
-- **`manually.yml`**: manual trigger for the same parse-and-merge flow.
+- **`nightly.yml`**: daily at 03:37 UTC, or on a manual trigger — runs `npm run parse && npm run test-generated`, commits results to a `generated` branch, and auto-merges a PR into `main` if anything changed.

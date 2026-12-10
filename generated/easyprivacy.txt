@@ -14525,6 +14525,7 @@ jzoxch.menswearhouse.com
 jzq915.playmobil.com
 jzqfac.bestsecret.ch
 k5app.byjus.com
+k7v3q2.vinted.com
 kaacsi.belvilla.nl
 kabokc.webuy.com
 kaden.netoff.co.jp
@@ -14830,6 +14831,7 @@ lead.blackrock.com
 leadcertain.actonservice.com
 leadership.zengerfolkman.com
 leadhit.io
+leadlatte.com
 leadmanagement.velocify.com
 leads.commercial.keurig.com
 leads.whatboxdigital.com
@@ -14900,6 +14902,7 @@ lets.instantify.it
 lets.playzingus.com
 lets.useflash.app
 lets.watcho.com
+letsruminate.com
 level.badlandgame.com
 levementum.actonservice.com
 levi247.levi.com
@@ -14942,6 +14945,7 @@ lifestyle.edm.globalsources.com
 lifestyle.tradeshow.globalsources.com
 lift.acquia.com
 liftedknowledge.com
+lighteatery.com
 lightenafterthought.com
 lighttalon.com
 lightwars.com
@@ -14954,6 +14958,7 @@ limecodesign.com
 limepeal.com
 limitowl.com
 limone.iltrovatore.it
+limotrolley.com
 lincoln-financial.lfd.com
 lincolnfinancialgroup.lfg.com
 lineside.networkrail.co.uk
@@ -15856,6 +15861,7 @@ log-lb.skyperfectv.co.jp
 log-pq.shopfully.cloud
 log-upload-os.hoyolab.com
 log-upload-os.hoyoverse.com
+log.ablyft.com
 log.adplex.co.kr
 log.aimtell.com
 log.aliyuncs.com
@@ -15942,6 +15948,7 @@ logomet.com
 logql.yahoo.co.jp
 logs-api.shoprunner.com
 logs-ingester.prod.zuddl.com
+logs-ingress.svc.vinted.com
 logs-partners.coupang.com
 logs.adplay.ru
 logs.animaapp.com
@@ -16228,6 +16235,7 @@ mapp.jysk.dk
 mapp.jysk.nl
 mapp.peacocks.co.uk
 mapp.yesstyle.com
+maptensor.com
 marblediscussion.com
 marbleseeds.com
 marceline.wantsext.me
@@ -18083,6 +18091,7 @@ metrics-api.librato.com
 metrics-dra.dt.hicloud.com
 metrics-go.experian.com
 metrics-ieeexplore.ieee.org
+metrics-ingress-web.svc.vinted.com
 metrics-logger.spot.im
 metrics-now.experian.com
 metrics-target.siriusxm.com
@@ -19269,6 +19278,7 @@ metrics.viasat.com
 metrics.viceroyhotelsandresorts.com
 metrics.viega.de
 metrics.vikingline.ee
+metrics.vinted.lt
 metrics.virginatlantic.com
 metrics.virginaustralia.com
 metrics.virginmedia.com
@@ -22325,6 +22335,7 @@ research.insidesales.com
 research.velocify.com
 researchlog.dbresearch.com
 resetpassword.surepetcare.io
+resjscdn.com
 resolution.taxdefensenetwork.com
 resolver.msg.global.xiaomi.net.iberostar.com
 resonantbrush.com

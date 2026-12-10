@@ -1,3 +1,4 @@
+aa.tweakers.nl
 ads.nextday.media
 advertising-cdn.dpgmedia.cloud
 advertising-module.api.dpgmedia.cloud
@@ -12,10 +13,13 @@ content2.wasmachines.nl
 content2.zoom.nl
 crnsgngrpj.nl
 dntblckmpls.nl
+go2.go2cloud.org
 kjdsfjisdfjr23.azurewebsites.net
 mt67.net
+nextdaymedia-ads.s3.amazonaws.com
 nojazz.eu
 preroll.omroepvenlo.nl
 publize.net
+traffic.12flirt.com
 trickyrock.com
 viadata.store

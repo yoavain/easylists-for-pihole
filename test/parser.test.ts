@@ -4,7 +4,7 @@ jest.mock("~resources/input", function() {
     return {
         getInput: () => ({
             target1: ["urlA", "urlB"],
-            target2: ["urlC", "urlD"]
+            target2: ["urlC", { domainList: "urlD" }]
         })
     };
 });
@@ -30,7 +30,7 @@ const okResponse = (text: string) => ({ ok: true, status: 200, statusText: "OK",
 const errorResponse = (status: number, statusText: string) => ({ ok: false, status, statusText, text: async () => "<html>error</html>" });
 
 import type { Stats } from "~src/parser";
-import { fetchText, filterDomains, parse } from "~src/parser";
+import { fetchText, filterDomainList, filterDomains, parse } from "~src/parser";
 
 describe("Test parser", () => {
 
@@ -113,13 +113,53 @@ describe("Test parser", () => {
             const result: string[] = filterDomains(content);
             expect(result).toEqual(["aaa.bb.cc.dd", "aaa.bb.cc.ee"]);
         });
+        it("Should accept digits, hyphens and short labels in every position", () => {
+            const content: string = [
+                "||a.walla.co.il^",
+                "||banners.news1.co.il^",
+                "||play.milly-style.co.il^",
+                "||example.xn--4dbrk0ce^"
+            ].join("\n");
+            const result: string[] = filterDomains(content);
+            expect(result).toEqual(["a.walla.co.il", "banners.news1.co.il", "example.xn--4dbrk0ce", "play.milly-style.co.il"]);
+        });
+        it("Should reject IP addresses and malformed labels", () => {
+            const content: string = [
+                "||213.8.137.51^",
+                "||-aaa.bb.cc^",
+                "||aaa-.bb.cc^",
+                "||aaa..bb.cc^",
+                "||localhost^"
+            ].join("\n");
+            expect(filterDomains(content)).toEqual([]);
+        });
+    });
+
+    describe("Test filterDomainList", () => {
+        it("Should return bare domains from a CRLF file, without comments or IP addresses", () => {
+            const content: string = [
+                "# comment.example.com",
+                "bbb.cc.dd",
+                "aaa.bb.cc",
+                "213.8.137.51",
+                "||eee.ff.gg^",
+                "bbb.cc.dd",
+                ""
+            ].join("\r\n");
+            const result: string[] = filterDomainList(content);
+            expect(result).toEqual(["aaa.bb.cc", "bbb.cc.dd"]);
+        });
     });
 
     describe("Test parse", () => {
         beforeEach(() => {
             jest.clearAllMocks();
             mockFetch.mockReset();
-            mockFetch.mockImplementation(async (url: string) => okResponse([`||aaa.bb.cc.${url}^`, `||xxx.yy.zz.${url}^$`].join("\n")));
+            mockFetch.mockImplementation(async (url: string) => {
+                const domains: string[] = [`aaa.bb.cc.${url}`, `xxx.yy.zz.${url}`];
+                // urlD is the domain list; the other sources use EasyList syntax
+                return okResponse((url === "urlD" ? domains : domains.map((domain) => `||${domain}^`)).join("\n"));
+            });
         });
         afterAll(() => {
             jest.restoreAllMocks();

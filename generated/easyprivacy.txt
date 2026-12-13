@@ -13974,6 +13974,7 @@ foodpackaging.kpfilms.com
 foodsouvlakibar.openapp.link
 foomjy.teacollection.com
 footballmedal.com
+fopkit.com
 forbes.realclearpolitics.com
 forbidden.actonservice.com
 forbin.actonservice.com
@@ -26479,6 +26480,7 @@ podbooth.martela.com
 podbooth.martela.no
 podbooth.martela.se
 podname.com
+podstudioapp.com
 poemprompt.com
 poeticpackage.com
 pointdigestion.com
@@ -27276,6 +27278,7 @@ read.telecoms.com
 readingguilt.com
 readingpartners.actonservice.com
 readourminds.com
+readthisweb.com
 ready.curriculumassociates.com
 ready.nerdery.com
 readymoon.com
@@ -29845,6 +29848,7 @@ siewmi.uncommongoods.com
 sig.ig.com
 sig.igmarkets.com
 sig.nadex.com
+sigmawizard.com
 sign.use-neo.com
 signalartists.com
 signalszone.com
@@ -33547,6 +33551,7 @@ soulfreedom.net
 soundmachine.net
 soundmuseums.com
 soundstocking.com
+souptasting.com
 sourcecodeapp.com
 sourcecodeinfo.com
 sourceoak.com
@@ -40326,6 +40331,7 @@ truebackpack.com
 truefaced.actonservice.com
 truejasmine.com
 truemfg.actonservice.com
+truescuba.com
 trueselfkeys.com
 truffle.bid
 trust.flexpay.io

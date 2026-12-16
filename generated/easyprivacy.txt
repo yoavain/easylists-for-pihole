@@ -8302,6 +8302,7 @@ bxumze.recordonline.com
 bxumze.times-gazette.com
 bxumze.tuscaloosanews.com
 by.mywd.com
+bydata.com
 bydst.com
 byhqrw.gopeople.co.kr
 byjpsr.bobags.com.br
@@ -27879,6 +27880,7 @@ rubwonders.com
 rubymoonwinery.com
 rubyswinehouse.com
 rudder-tracking.rudderstack.com
+rudtrack.theepochtimes.com
 rugttt.robinson.com
 ruhpbn.zhigaojixie.com
 rum-collector.leaderint.workers.dev

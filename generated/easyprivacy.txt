@@ -5872,6 +5872,7 @@ apcinfo.vertexstandard.com
 ape-tagit.timeinc.net
 apeagle.io
 apenterprise.io
+apeorganics.com
 aperio.leicabiosystems.com
 apfbrk.butorline.hu
 apharponloun.com
@@ -7605,6 +7606,7 @@ berserkhydrant.com
 bersondeanstevens.actonservice.com
 bestboundary.com
 bestbuy.actonservice.com
+bestcaradvice.com
 bestclimbers.net
 bestcoffeemachine.net
 bestill.help.no
@@ -8146,6 +8148,7 @@ brotherslocket.com
 brownboxgroup.com
 browndogmanor.com
 brownmouse.net
+browsecasts.com
 browser-intake-datadoghq.com
 browser-updater.yandex.net
 browser.covatic.io
@@ -10409,6 +10412,7 @@ dap.hindustantimes.com
 dapperdiscussion.com
 darkartsyoga.com
 darklinear.net
+darkmeteor.com
 darngavel.com
 dart.onjoyri.de
 dash.getsitecontrol.com
@@ -11160,6 +11164,7 @@ delete.atea.fi
 deleteme.intuit.com
 delicatecascade.com
 deliciousducks.com
+deliciousrev.com
 delikoko.openapp.link
 delivery.email-pepipost.branch.rocks
 delivery.lululemon.com
@@ -11197,6 +11202,7 @@ dessertwhiskey.com
 desuscripcion.phg.palladiumhotelgroup.com
 detailedgovernment.com
 detailedkitten.com
+detailmgr.com
 details.pella.com
 detectdinner.com
 detectdiscovery.com

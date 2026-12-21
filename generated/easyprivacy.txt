@@ -4943,6 +4943,7 @@ alamocapital.actonservice.com
 alapita.openapp.link
 alb.reddit.com
 albanychicago.advancedtech.com
+alchemyjewels.com
 ald.aldautomotive.be
 alereinc.actonservice.com
 aleroninc.actonservice.com
@@ -5169,6 +5170,7 @@ analytics-stamp.confi.com.vc
 analytics-static.ugc.bazaarvoice.com
 analytics-tracker.thescore.com
 analytics-tracking.meetup.com
+analytics-v2.eip.telegraph.co.uk
 analytics-wcms.joins.net
 analytics-zone-1.api.leadfamly.com
 analytics.163.com
@@ -7680,6 +7682,7 @@ bigdata.clarin.com
 bigfishapparel.com
 biggerbling.com
 bighornbasin.net
+bigpawdesigns.com
 bigpicframing.com
 bigwetbrush.com
 bigworldfashion.com
@@ -9933,6 +9936,7 @@ cruntn.receno.com
 crvayw.kagunosato.com
 crwdcntrl.net
 cryo.socialblade.com
+cryptcal.com
 crypticgenius.com
 crypto.egghead.link
 crystalboulevard.com
@@ -10047,6 +10051,7 @@ culture.pandasuite.io
 culturedcamera.com
 culturedfeather.com
 cumbersomecarpenter.com
+cuppadoodle.com
 cups.republicoftea.com
 curated.fieldtest.cc
 curatedtea.com
@@ -11843,6 +11848,7 @@ dqsfil.pikolinos.com
 dr6vcclmzwk74.cloudfront.net
 dragcal.com
 dragonbats.com
+dragonlace.net
 dragontamer.net
 drainpaste.com
 dramajib.com

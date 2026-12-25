@@ -5892,6 +5892,7 @@ api.apiok.net.iberostar.com
 api.autopilothq.com
 api.bunzlaucastle.com
 api.croct.io
+api.data.pt.mcclatchy.com
 api.digitalpiloten.org
 api.elliehuxtable.com
 api.fuck.education
@@ -10279,6 +10280,7 @@ d.wi-fi.ru
 d.xapcard.com
 d10lpsik1i8c69.cloudfront.net
 d11bdev7tcn7wh.cloudfront.net
+d142xaskhyz56v.cloudfront.net
 d169bbxks24g2u.cloudfront.net
 d16fk4ms6rqz1v.cloudfront.net
 d16hi2v1mh7lg7.cloudfront.net
@@ -14242,6 +14244,7 @@ friendlycrayon.com
 friendlyfold.com
 friendlylook.com
 friends.hyll.com
+friskyfever.com
 frog.editorx.com
 frog.yuanfudao.com
 frogator.com
@@ -14303,15 +14306,19 @@ fufoir.aif.ru
 fuicmy.hana-mail.jp
 fujifilmdb.fujifilmdiosynth.com
 fullerton-app.hotdoc.com.au
+fullpeek.com
 fullrestore.net
 fulmar.net.anwalt.de
 fumblingform.com
 functionalcrown.com
 functionalfeather.com
+fundguidebook.com
 fundraising.centuryresources.com
+fundsrevealed.com
 funkpit.com
 funnelbox.actonservice.com
 funnelserv.systems
+funnyhobby.com
 funoverbored.com
 funoverflow.com
 funtoyplanet.com
@@ -19995,6 +20002,8 @@ log.ren.tv
 log.rhythmtowers.com
 log.rutube.ru
 log.seekda.com
+log.shortbread.analytics.console.aws.a2z.com
+log.shortbread.console.api.aws
 log.sina.cn
 log.snapdeal.com
 log.strawpoll.com
@@ -20259,6 +20268,7 @@ lrnetherlands.wolterskluwer.com
 lrp7.carrefour-banque.fr
 lrpoland.wolterskluwer.com
 lrslovakia.wolterskluwer.com
+ls.dycdn.net
 lsdm.co
 lsixuz.agrifournitures.fr
 lslynl.chiashake.cz
@@ -20580,6 +20590,7 @@ mandant.net.anwalt.de
 mandrillapp.zola.com
 mangamad.com
 manilazoo.com
+mansempire.com
 manufacturing.autodeskcommunications.com
 manydiamonds.com
 manyfishes.com
@@ -24734,6 +24745,7 @@ newsuccesssecret.com
 newsvehicles.com
 newtest.wunderman-email.cjm.adobe.com
 nex.163.com
+nextfemale.com
 nextsmarty.com
 nexttopchef.com
 nexus.firecrown.com
@@ -26587,6 +26599,7 @@ portal.krollontrack.co.uk
 pos.baidu.com
 posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com
 posgrados.unisabana.edu.co
+poshtubs.com
 possibilities.theajinetwork.com
 possibleboats.com
 possiblepencil.com
@@ -26713,6 +26726,7 @@ private.cervicalcancer-risk.com
 private.roche.com
 private.wccftech.com
 privateclient.hubinternational.com
+privyrecords.com
 prkvlr.camper.com
 prnzxf.glamira.se
 pro.bizportal.co.il
@@ -27405,6 +27419,7 @@ redbricksoap.com
 redclassic.actonservice.com
 redditstream.arborapps.io
 reddwarf.till-sanders.de
+redefinethe.net
 redexecs.com
 redirect.cuballama.com
 redirect.indacar.io
@@ -27846,6 +27861,7 @@ roosteasy.com
 root9b.actonservice.com
 ros3d4dbs3px.salud-masculina.info
 roseincome.com
+rotproof.com
 rottenray.com
 roulette.abzorbagames.com
 routebug.com
@@ -28899,6 +28915,7 @@ scratchsofa.com
 screechingfurniture.com
 screechingstocking.com
 screechingstove.com
+screenandhire.com
 screenphotos.com
 scribblestring.com
 scribe.wongnai.com
@@ -29893,6 +29910,7 @@ shortener.np6.com
 show.decorex.com
 show.kbb.co.uk
 showcase.inhaabit.com
+showntour.com
 showsteel.com
 shqmetrics.sony.com
 shredform.com
@@ -35829,6 +35847,7 @@ summary.bookoffonline.co.jp
 summary.instaread.co
 summerhamster.com
 summerobject.com
+summerroofer.com
 summit.edm.globalsources.com
 suncanny.marvel.com
 suncanny.marvelhq.com
@@ -37631,6 +37650,8 @@ toolcapital.com
 toolforthought.com
 tools.ricoh.co.uk
 tools.ricoh.de
+tools.shortbread.analytics.console.aws.a2z.com
+tools.shortbread.panorama.console.api.aws
 toonboom.actonservice.com
 toonboomanimation.actonservice.com
 top-fwz1.mail.ru
@@ -41571,6 +41592,7 @@ voeux2020.wearemip.com
 voice.thewealthadvisor.com
 voicepins.com
 voicewinds.com
+voidcolor.com
 voidgoo.com
 voiply.actonservice.com
 vois.vodafone.com

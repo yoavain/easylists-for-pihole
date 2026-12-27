@@ -52,9 +52,9 @@
         "jest": "30.5.2",
         "lint-staged": "17.7.0",
         "prettier": "3.10.2",
-        "rimraf": "6.1.4",
+        "rimraf": "6.1.5",
         "ts-jest": "29.4.15",
-        "tsx": "4.23.15",
+        "tsx": "4.23.16",
         "typescript": "npm:@typescript/typescript6@6.0.2"
     },
     "lint-staged": {
